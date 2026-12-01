@@ -1,0 +1,56 @@
+h1{
+    color: rgb(70, 20, 55);
+    text-align: center;
+    text-decoration: underline;
+}
+body{
+    /*background-color: rgb(226, 205, 121);*/
+    background-image: url('https://images.pexels.com/photos/459225/pexels-photo-459225.jpeg?auto=compress&cs=tinysrgb&h=627&fit=crop&w=1200');
+    color: black;
+    background-repeat:no-repeat;
+    background-size:cover;
+}
+table,th,td{
+    border:3px solid black;
+    border-collapse: collapse;
+    margin-top: 150px;
+    margin-left: 250px;
+    padding: 10px;
+
+}
+th{
+    background-color: bisque;
+    text-align: center;
+}
+.a{
+    background-color: rgb(160, 225, 204);
+    text-align: center;
+}
+.b{
+    background-color: rgb(206, 175, 232);
+    text-align: center;
+}
+.z{
+    background-color: rgb(199, 235, 127);
+    text-align: center;
+}
+.c{
+    background-color: rgb(241, 169, 75);
+    text-align: center;
+}
+.d{
+    background-color: rgb(214, 150, 127);
+    text-align: center;
+}
+.e{
+    background-color: rgb(242, 147, 217);
+    text-align: center;
+}
+.f{
+    background-color: rgb(231, 236, 98);
+    text-align: center;
+}
+.g{
+    background-color: rgb(165, 204, 237);
+    text-align: center;
+}
