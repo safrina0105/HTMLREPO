@@ -1,0 +1,164 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f0e8;
+    color: #333;
+}
+
+.header {
+    background-color: #654321;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+.header p {
+    font-size: 18px;
+}
+
+.navbar {
+    background-color: #222;
+    text-align: center;
+    padding: 12px;
+}
+
+.navbar a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+}
+
+.navbar a:hover {
+    background-color: #8b5a2b;
+    border-radius: 4px;
+}
+
+.home {
+    text-align: center;
+    background-color: white;
+    width: 900px;
+    margin: 20px auto;
+    padding: 30px;
+    box-shadow: 2px 2px 8px lightgray;
+}
+
+.home h2 {
+    color: #654321;
+    font-size: 28px;
+}
+
+.home p {
+    font-size: 16px;
+    width: 800px;
+    margin: 15px auto;
+}
+
+.home img {
+    width: 100%;
+    height: 400px;
+    margin-top: 15px;
+    border-radius: 4px;
+}
+
+.content {
+    width: 900px;
+    margin: auto;
+    padding: 0 15px;
+}
+
+.section-title {
+    text-align: center;
+    color: #654321;
+    font-size: 28px;
+    margin-top: 40px;
+}
+
+.dog {
+    background-color: white;
+    margin: 25px 0;
+    padding: 20px;
+    border-left: 5px solid #8b5a2b;
+    box-shadow: 2px 2px 8px lightgray;
+}
+
+.dog h2 {
+    color: #654321;
+    font-size: 24px;
+}
+
+.dog h3 {
+    color: #8b5a2b;
+}
+
+.dog ul {
+    margin-left: 20px;
+}
+
+.dog li {
+    padding: 3px 0;
+}
+
+.dog a {
+    color: #b45f20;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.dog a:hover {
+    color: red;
+}
+
+.dog img {
+    width: 400px;
+    height: 300px;
+    display: block;
+    margin: 15px auto;
+    border-radius: 4px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 30px 0;
+    background-color: white;
+}
+
+th {
+    background-color: #654321;
+    color: white;
+    padding: 12px;
+    border: 1px solid #ccc;
+}
+
+td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ccc;
+}
+
+tr:hover {
+    background-color: #f0d9bd;
+}
+
+.footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+.footer a {
+    color: #f5c27a;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
